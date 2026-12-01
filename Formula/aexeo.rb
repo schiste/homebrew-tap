@@ -3,20 +3,20 @@
 class Aexeo < Formula
   desc "SEO and GEO site auditing CLI"
   homepage "https://github.com/schiste/Aexeo"
-  version "0.0.30"
+  version "0.0.31"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/schiste/Aexeo/releases/download/v0.0.30/aexeo-cli-darwin-arm64"
-      sha256 "089c13db24578f295e28f407755beb843ff0b60c5eacd0733599fdc94c09f1f6"
+      url "https://github.com/schiste/Aexeo/releases/download/v0.0.31/aexeo-cli-darwin-arm64"
+      sha256 "6d9f39d6b385a2cff42a4bc80b861c7ea885b43521a74613b511d63162f9220f"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/schiste/Aexeo/releases/download/v0.0.30/aexeo-cli-linux-x86_64"
-      sha256 "3f5035208718a95463ebd1386e48ee3e39a32e628370a5c230b13c8a25355b1c"
+      url "https://github.com/schiste/Aexeo/releases/download/v0.0.31/aexeo-cli-linux-x86_64"
+      sha256 "53327a3f44a1596653bcd810b87feb57a17e1c0e058231be1b5d2e1925bb9670"
     end
   end
 
