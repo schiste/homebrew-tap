@@ -8,25 +8,25 @@ class Aethyme < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/schiste/Aethyme/releases/download/v0.8.286/aethyme-v0.8.286-aarch64-apple-darwin.tar.gz"
-      sha256 "d89b6284d16c2539fd97f14a90fc0e4fe1ba19ab14ba65720c55ad0887ff2789"
+      url "https://github.com/schiste/Aethyme/releases/download/v0.8.287/aethyme-v0.8.287-aarch64-apple-darwin.tar.gz"
+      sha256 "16ffa981809cf71f345215b2ca3065f2c7a1a427a03d0b32c08ac119b0aaf1b5"
     end
 
     on_intel do
-      url "https://github.com/schiste/Aethyme/releases/download/v0.8.286/aethyme-v0.8.286-x86_64-apple-darwin.tar.gz"
-      sha256 "30cdf1f75e5a1b525ad4676e59c46d67f9023f94a054dfd5ac7701c439b59750"
+      url "https://github.com/schiste/Aethyme/releases/download/v0.8.287/aethyme-v0.8.287-x86_64-apple-darwin.tar.gz"
+      sha256 "ab60b780824669a49a4514e9cc8684e0ce6b5e85728a5d073624f2e3926d96cb"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/schiste/Aethyme/releases/download/v0.8.286/aethyme-v0.8.286-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "031005be8c2991969b02abf0f454f620b90be693f7f7d9baba15856388557e03"
+      url "https://github.com/schiste/Aethyme/releases/download/v0.8.287/aethyme-v0.8.287-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "0ee8edadefc7ebe1932b21776ee2fb6f00dbe0540b0bae2a0b1de3f774674f70"
     end
 
     on_intel do
-      url "https://github.com/schiste/Aethyme/releases/download/v0.8.286/aethyme-v0.8.286-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "f67db5f771871beb5421787d5dccefbd2fc05432a3294a4b73029be5a3116462"
+      url "https://github.com/schiste/Aethyme/releases/download/v0.8.287/aethyme-v0.8.287-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "5673bd66c6e86d4e183b1d2317211c068783fb373e28eb06259831888c510258"
     end
   end
 
