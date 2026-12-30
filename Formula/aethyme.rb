@@ -13,7 +13,7 @@ class Aethyme < Formula
 
     def message
       <<~EOS
-        Aethyme 0.8.299 has no build for Intel Macs: 0.8.288 is the last version with one.
+        Aethyme 0.8.300 has no build for Intel Macs: 0.8.288 is the last version with one.
         An installed version keeps working (`brew pin aethyme` stops upgrade attempts).
         To run a newer one, build from source in a clone of https://github.com/schiste/Aethyme:
           cargo install --locked --path packages/aethyme/rust/crates/aethyme-cli
@@ -24,14 +24,14 @@ class Aethyme < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/schiste/Aethyme/releases/download/v0.8.299/aethyme-v0.8.299-aarch64-apple-darwin.tar.gz"
-      sha256 "22398ab37c76afbd0ac2e6578d687d126978f9fd040d69c89386dcb3a26ec97e"
+      url "https://github.com/schiste/Aethyme/releases/download/v0.8.300/aethyme-v0.8.300-aarch64-apple-darwin.tar.gz"
+      sha256 "3d6db53d9852a4994a9ab3e0ad557060e81a4ba66c0e8645d8b395dc1a6f9493"
     end
 
     # A formula needs a URL on every platform; nothing is fetched from this one.
     on_intel do
-      url "https://github.com/schiste/Aethyme/releases/download/v0.8.299/aethyme-v0.8.299-aarch64-apple-darwin.tar.gz"
-      sha256 "22398ab37c76afbd0ac2e6578d687d126978f9fd040d69c89386dcb3a26ec97e"
+      url "https://github.com/schiste/Aethyme/releases/download/v0.8.300/aethyme-v0.8.300-aarch64-apple-darwin.tar.gz"
+      sha256 "3d6db53d9852a4994a9ab3e0ad557060e81a4ba66c0e8645d8b395dc1a6f9493"
 
       depends_on IntelMacEnded
     end
@@ -39,13 +39,13 @@ class Aethyme < Formula
 
   on_linux do
     on_arm do
-      url "https://github.com/schiste/Aethyme/releases/download/v0.8.299/aethyme-v0.8.299-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "2ab655c0c045254bbedbe2f5a35f771a2763748cb068cfba0d191deb7eb00979"
+      url "https://github.com/schiste/Aethyme/releases/download/v0.8.300/aethyme-v0.8.300-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "7e85eb0520d4c8327a6c7fc805855f66f5840eb14fd90421d73fe8bcdb5466fb"
     end
 
     on_intel do
-      url "https://github.com/schiste/Aethyme/releases/download/v0.8.299/aethyme-v0.8.299-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "83b22e4c16cbde7d5b8ae497fc9430ba739147186698471a9dd8400e04bf6aad"
+      url "https://github.com/schiste/Aethyme/releases/download/v0.8.300/aethyme-v0.8.300-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "55086fd5267a7c93f6936282a5db737c6f2f561bde8b65111cc8dc2a744177f5"
     end
   end
 
